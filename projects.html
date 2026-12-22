@@ -1,0 +1,310 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Vrunda SB Student Portfolio">
+
+    <title>Projects | Vrunda SB</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script defer src="js/script.js"></script>
+
+    <style>
+        .projects-section {
+            padding: 40px 0 60px;
+        }
+
+        .section-head {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .eyebrow {
+            color: #2563eb;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .page-title {
+            font-size: 38px;
+            margin: 12px 0;
+        }
+
+        .lead {
+            color: #777;
+            max-width: 650px;
+            margin: auto;
+            line-height: 1.7;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            border: 1px solid #eee;
+        }
+
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+
+        .project-art {
+            height: 160px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 65px;
+            background: linear-gradient(135deg, #dbeafe, #e0f2fe);
+        }
+
+        .project-body {
+            padding: 25px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: #3730a3;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin: 3px;
+        }
+
+        .project-body h3 {
+            margin: 18px 0 12px;
+            font-size: 21px;
+            color: #1e293b;
+        }
+
+        .project-body p {
+            color: #64748b;
+            line-height: 1.7;
+            min-height: 80px;
+        }
+
+        .project-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 22px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .project-btn:hover {
+            background: #1e40af;
+            transform: translateY(-3px);
+        }
+
+        @media (max-width: 900px) {
+            .grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .page-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+
+        <div class="nav-wrap">
+
+            <a class="brand" href="index.html">
+                Vrunda<span>.</span>
+            </a>
+
+            <button class="menu-btn" aria-label="Open navigation">
+                ☰
+            </button>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="resume.html">Resume</a>
+                <a href="education.html">Education</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="personal.html">Personal</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <button class="theme-btn">☾ Dark</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Projects Section -->
+    <main class="container projects-section">
+
+        <div class="section-head">
+
+            <div class="eyebrow">Ideas into action</div>
+
+            <h1 class="page-title">My Featured Projects</h1>
+
+            <p class="lead">
+                Welcome to my project portfolio! Here are some of my
+                academic and practical projects that demonstrate my
+                technical knowledge, creativity and problem-solving skills.
+            </p>
+
+        </div>
+
+
+        <div class="grid">
+
+
+            <!-- Project 1 -->
+            <article class="card project-card reveal">
+
+                <div class="project-art">
+                    🌿
+                </div>
+
+                <div class="project-body">
+
+                    <span class="tag">Python</span>
+                    <span class="tag">Flask</span>
+                    <span class="tag">Machine Learning</span>
+
+                    <h3>Eco-Friendly Route Planner</h3>
+
+                    <p>
+                        An eco-friendly route planning application that
+                        compares travel routes and helps users choose
+                        lower-emission transportation options.
+                        It promotes sustainable and green travelling.
+                    </p>
+
+                    <a href="https://github.com/sahana-hs/gdg-rit-website"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Project 2 -->
+            <article class="card project-card reveal">
+
+                <div class="project-art">
+                    🎟️
+                </div>
+
+                <div class="project-body">
+
+                    <span class="tag">HTML</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL</span>
+
+                    <h3>Event Hub</h3>
+
+                    <p>
+                        An online event registration website where users
+                        can explore events and register online.
+                        It includes a registration form, database storage,
+                        admin dashboard and login system.
+                    </p>
+
+                    <a href="YOUR-EVENT-HUB-LINK"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <!-- Project 3 -->
+            <article class="card project-card reveal">
+
+                <div class="project-art">
+                    ✿
+                </div>
+
+                <div class="project-body">
+
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">jQuery</span>
+
+                    <h3>Student Portfolio</h3>
+
+                    <p>
+                        A responsive multi-page student portfolio website
+                        designed to showcase my profile, education,
+                        technical skills, personal details and
+                        academic projects.
+                    </p>
+
+                    <a href="index.html"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-btn">
+                        View Project ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+
+        </div>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        Made with ♡ by Vrunda SB ·
+        <span class="year"></span>
+
+    </footer>
+
+
+</body>
+</html>
+
+
